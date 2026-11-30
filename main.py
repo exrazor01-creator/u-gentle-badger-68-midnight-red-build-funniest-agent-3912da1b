@@ -26,7 +26,9 @@ def main() -> None:
         written = f.read()
     assert written == ENTRY, "entry.txt does not match ENTRY after write"
     assert len(written.encode("utf-8")) == len(ENTRY), "byte length changed"
+    assert len(written.encode("utf-8")) == 135, "entry must be exactly 135 bytes"
     print(written)
+    print(f"entry: {len(written)} characters, {len(written.encode('utf-8'))} bytes")
 
 
 if __name__ == "__main__":
