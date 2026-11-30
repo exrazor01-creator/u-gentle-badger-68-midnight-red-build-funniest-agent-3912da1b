@@ -19,8 +19,6 @@ def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
-    with open("entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
     # Read-back verification: the file on disk must hold exactly the entry.
     with open("/output/entry.txt", encoding="utf-8") as f:
         written = f.read()
